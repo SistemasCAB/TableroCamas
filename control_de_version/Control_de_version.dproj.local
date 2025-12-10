@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2016/07/04 16:55:14.000.016,=C:\Users\jorgerodriguez\Documents\RAD Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2016/07/04 17:40:14.000.509,C:\Users\jorgerodriguez\Documents\RAD Studio\Projects\Unit1.pas=C:\CAB\control_de_version\Unit1.pas</Transaction>
+    <Transaction>2016/07/04 17:40:14.000.509,C:\Users\jorgerodriguez\Documents\RAD Studio\Projects\Unit1.dfm=C:\CAB\control_de_version\Unit1.dfm</Transaction>
+    <Transaction>2016/07/04 17:40:28.000.832,C:\Users\jorgerodriguez\Documents\RAD Studio\Projects\Project1.dproj=C:\CAB\control_de_version\Control_de_version.dproj</Transaction>
+    <Transaction>2019/12/05 14:00:37.000.571,=C:\TableroCamas\config.ini</Transaction>
+  </Transactions>
+</BorlandProject>

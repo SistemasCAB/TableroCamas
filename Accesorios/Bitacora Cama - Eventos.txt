@@ -1,0 +1,16 @@
+EVENTOS:
+1- Ingreso de paciente
+2- Egreso de paciente
+3- Cambio de cama (desde cama A a cama B)
+4- Epicrisis (UCI - Internación Piso)
+5- Alta quirúgica (Enfermeros)
+6- Tarea de Mantenimiento - creación
+7- Tarea de Mantenimiento - inicio
+8- Tarea de Mantenimiento - fin
+9- Tarea de Limpieza - creación
+10- Tarea de Limpieza - inicio
+11- Tarea de Limpieza - fin
+12- Alerta cambio de estado de la cama - Creación
+13- Alerta cambio de estado de la cama - Lectura
+14- Alerta nueva tarea de mantenimiento - Creación
+15- Alerta nueva tarea de mantenimiento - Lectura
